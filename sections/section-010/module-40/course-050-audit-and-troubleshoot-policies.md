@@ -12,8 +12,6 @@ The drawing shows the method as a loop. After each repair, you run the test matr
 
 Start with what exists. List every policy in the cluster, then describe the ones that touch the failing path. The list shows the name and the pod selector of each policy. The `describe` output shows what each policy allows.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get networkpolicy --all-namespaces
 kubectl -n starfleet describe networkpolicy scout-to-probe

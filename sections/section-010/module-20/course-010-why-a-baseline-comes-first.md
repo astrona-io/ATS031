@@ -8,8 +8,6 @@ On this page, you first see the open state with real requests. Then you learn wh
 
 Before you write a policy, check two things. No namespace holds a NetworkPolicy yet, and a pod in one namespace can reach a Service in another. The `shuttle` pod in `dock` has nothing to do with the `probe` pods in `starfleet`, yet the request below should succeed.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get networkpolicy --all-namespaces
 kubectl -n dock exec shuttle -- wget -q -T 3 -O- http://probe.starfleet/

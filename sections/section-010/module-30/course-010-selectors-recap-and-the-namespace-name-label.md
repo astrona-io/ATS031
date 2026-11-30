@@ -29,8 +29,6 @@ Since Kubernetes 1.21, the API server sets the label `kubernetes.io/metadata.nam
 
 You can see this label on the playground namespaces. The first command lists all namespaces with their labels. The second prints the labels of `starfleet` only.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get namespaces --show-labels
 kubectl get namespace starfleet -o jsonpath='{.metadata.labels}'

@@ -10,8 +10,6 @@ The kubelet is the agent on each node that starts pods and runs their health che
 
 The `probe` pods use an HTTP readiness probe on port 8080. The namespace has a default-deny policy. So if policy applied to the probe request, the network plugin would drop it. Look at the pods and the policies:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n starfleet get pods -o wide
 kubectl -n starfleet get networkpolicy

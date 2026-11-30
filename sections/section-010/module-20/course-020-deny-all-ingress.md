@@ -10,8 +10,6 @@ A default-deny ingress policy needs only two fields. Its `podSelector` is empty,
 
 Write `policyTypes` out, even though Kubernetes can work it out. When the field is missing, Kubernetes sets the type from the sections that exist. A policy with no `egress` section then never isolates egress.
 
-<!-- astrona:playground:renew -->
-
 Save this as `networkpolicy-default-deny-ingress.yaml`:
 
 ```yaml

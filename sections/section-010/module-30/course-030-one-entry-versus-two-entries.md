@@ -10,8 +10,6 @@ The goal is to allow only the `shuttle` pod in `outpost`. Start from a namespace
 
 The items in a `from` list are alternatives. A connection that matches any one item is allowed. First remove all policies in `starfleet`:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n starfleet delete networkpolicy --all
 ```

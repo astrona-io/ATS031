@@ -28,8 +28,6 @@ Before you run the table, you need a safe way to send each request. A request wi
 
 So wrap the request in a small shell function. The function sets a time limit and prints one word. Define it in your shell, then use it for every row. It uses `wget -T 3`, so each request ends within about three seconds.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 check_path() {
   namespace="$1"; pod="$2"; url="$3"

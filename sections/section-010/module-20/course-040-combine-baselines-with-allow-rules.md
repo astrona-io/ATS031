@@ -10,8 +10,6 @@ A single policy can isolate ingress and egress together. Its `policyTypes` lists
 
 Start from a clean namespace, so that earlier experiments do not change the result. The command below deletes every NetworkPolicy in `outpost`:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n outpost delete networkpolicy --all
 ```

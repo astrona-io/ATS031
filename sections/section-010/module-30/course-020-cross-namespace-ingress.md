@@ -10,8 +10,6 @@ The `shuttle` pod in `outpost` should reach the `probe` pods in `starfleet` on p
 
 The first attempt selects the whole namespace. With this peer, every pod in `outpost` becomes an allowed source.
 
-<!-- astrona:playground:renew -->
-
 Save this as `networkpolicy-probe-from-outpost.yaml`:
 
 ```yaml
