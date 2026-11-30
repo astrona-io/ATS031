@@ -16,8 +16,6 @@ The drawing shows the order. The `kube-proxy` rules rewrite the address first, a
 
 You can see this with a policy that makes the mistake on purpose. It allows the `shuttle` pod in `starfleet` to reach the `probe` pods on port 80. The pods listen on 8080, so the request through the Service fails. First remove the old policies:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n starfleet delete networkpolicy --all
 ```

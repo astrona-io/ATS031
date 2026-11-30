@@ -8,8 +8,6 @@ It is also the baseline that breaks things first. Every pod relies on outgoing c
 
 The egress baseline is the mirror image of the ingress baseline. It selects all pods with `podSelector: {}` and lists `Egress` in `policyTypes`. It has no `egress` section, so the list of allowed destinations is empty.
 
-<!-- astrona:playground:renew -->
-
 Save this as `networkpolicy-default-deny-egress.yaml`:
 
 ```yaml

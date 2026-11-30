@@ -21,8 +21,6 @@ The example uses the range `0.0.0.0/0`, which matches every IPv4 address. One po
 
 Start with no policy in `dock`. Then store the addresses of two `shuttle` pods and of the `telemetry` pod in shell variables:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n dock delete networkpolicy --all
 STARFLEET_SHUTTLE_IP=$(kubectl -n starfleet get pod shuttle -o jsonpath='{.status.podIP}')

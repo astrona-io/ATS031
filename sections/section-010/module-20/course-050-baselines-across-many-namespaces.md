@@ -10,8 +10,6 @@ A namespace label is a key and value pair on the Namespace object. You can selec
 
 Label `starfleet` and `dock` with a key that marks them as needing the baseline. Leave `outpost` out for now, so that you can see the difference.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl label namespace starfleet baseline=deny
 kubectl label namespace dock baseline=deny

@@ -10,8 +10,6 @@ To allow the API server, you first need its address. Every cluster has a Service
 
 The Service forwards to the real address of the API server. That address is listed in an EndpointSlice, the object that stores the addresses behind a Service. Look at both:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get service kubernetes
 kubectl get endpointslice -l kubernetes.io/service-name=kubernetes

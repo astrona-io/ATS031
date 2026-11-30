@@ -8,8 +8,6 @@ On this page, you see this symptom on the `scout` pod. You find out where the cl
 
 The `scout` pod runs a test script that does three separate things. It sends a DNS query, it calls the `probe` Service, and it calls the Kubernetes API server. The script prints `ok` or `fail` for each step. Each step has a limit of three seconds, so the script never hangs. Run it now:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n starfleet exec scout -- python /app/check.py
 ```

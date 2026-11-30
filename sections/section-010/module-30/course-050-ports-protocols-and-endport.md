@@ -13,8 +13,6 @@ Before you write a port rule, find out what the pod really listens on. The `tele
 
 Both listeners answer each message with one line of text. Read the declared ports from the pod:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n dock delete networkpolicy --all
 kubectl -n dock get pod telemetry -o jsonpath='{.spec.containers[0].ports}'
