@@ -135,7 +135,7 @@ Strict guidelines:
   `## Your mission` section or lab commands, because the platform shows the
   lab right after it.
 - **Renew the playground before hands-on work.** Every reading part that
-  runs commands has `<!-- astrona:playground:renew -->` exactly once, on its
+  runs commands has ` ` exactly once, on its
   own line, right before the first hands-on step (the first "Save this as"
   or the first command block), so the playground timer is reset before the
   learner needs the playground. Not on landing pages (they carry
@@ -385,3 +385,23 @@ python3 scripts/ci/check-authors.py            # intro page 30 against AUTHORS.m
 
 CI boots only the labs and playgrounds a pull request changes
 (`scripts/ci/list-environments.sh`).
+
+### Releases: a locked OCI copy of the course
+
+Publishing a GitHub release runs `.github/workflows/release.yml`. It needs a
+tag such as `v1.2.0` (or `v1.2.0-rc.1`) on a commit that is already on `main`.
+It runs the five course checks above and then pushes the course to
+`ghcr.io/<owner>/courses/<repo>:<version>`, with the `v` dropped from the tag.
+Labs are not run again; pull requests test them.
+
+- Artifact type `application/vnd.astrona.course.v1`, one layer
+  `application/vnd.astrona.course.content.v1.tar+gzip`: `git archive` of the
+  tag under one folder `<REPO>-<version>/`, the same shape as a GitHub tarball,
+  built with `gzip -n`, so one tag always gives the same bytes.
+- The annotations carry the version, commit, commit time, source repository
+  and `io.astrona.training.id`.
+- A version is published once. If the tag already exists in the registry, the
+  run fails instead of overwriting it. To change the content, make a new
+  release.
+- The tarball, its `.sha256` file and the artifact digest are attached to the
+  GitHub release.
