@@ -9,8 +9,6 @@ This ungraded playground is one virtual machine (VM) that runs a single-node Kub
 
 Because the node is a real machine, you read and change the real static pod manifests in `/etc/kubernetes/manifests`. A static pod is a pod that the kubelet starts from a manifest file on the node, without the API server. That is the same work you do on a node in the exam.
 
-<!-- astrona:playground:renew -->
-
 Open a shell on the node. You log in as the `student` user, which has `sudo` and a kubeconfig file for the cluster. A kubeconfig file tells kubectl, the Kubernetes command-line tool, which cluster to use and which credentials to send.
 
 ```sh

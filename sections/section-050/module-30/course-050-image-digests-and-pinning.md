@@ -22,8 +22,6 @@ A pod can report either form, depending on how the runtime pulled the image. So 
 
 Now look at real digests. `crictl` is the command line client for the CRI (Container Runtime Interface), and it talks to the container runtime on the node. `crictl images --digests` lists the images that the node knows, with a digest column. Run it on the control plane node, and also list the images that `kubeadm` needs for a given version:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 NODE=astro-ats-031-playground-050-03-control-plane
 podman exec $NODE crictl images --digests

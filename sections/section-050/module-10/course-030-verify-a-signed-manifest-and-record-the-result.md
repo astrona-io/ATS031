@@ -22,8 +22,6 @@ The public key must come from a trusted source too. If an attacker can swap the 
 
 You can now run the check. The `openssl dgst -verify` command takes the public key, the signature file and the signed data, and it reports whether the signature matches.
 
-<!-- astrona:playground:renew -->
-
 To compare a good case with a bad case, first create the forged manifest again. It is a file in the node container, so it may no longer exist. The first command below writes it, the second verifies the real manifest, and the third verifies the forged one:
 
 ```sh

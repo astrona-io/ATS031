@@ -10,8 +10,6 @@ Each tool reports its own version, with its own command:
 - `kubeadm version -o json` does the same for `kubeadm`, in JSON (JavaScript Object Notation) format.
 - `kubelet --version` prints one line.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 NODE=astro-ats-031-playground-050-02-control-plane
 MIRROR=/var/lib/training-release/k8s

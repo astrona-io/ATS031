@@ -22,8 +22,6 @@ The drawing shows the three ports, who can reach each one, and that `readOnlyPor
 
 The `shuttle` pod is a client pod in the cluster. Pods can reach the IP address of a node, so a compromised pod could read this port. Open a shell on the node, find the InternalIP address of the node, and send a request from `shuttle` to port `10255` at that address. The `head -c 300` command keeps only the first 300 characters of the answer:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-031-playground-020-05
 NODE=astro-ats-031-playground-020-05

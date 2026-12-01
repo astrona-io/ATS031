@@ -28,8 +28,6 @@ The drawing shows the two limits on a node credential. The node authorizer limit
 
 The two features only help if they are switched on, so check that first. Both are set as flags on the API server. A cluster built with kubeadm, which is what `kind` builds, runs the API server as a static pod. A static pod is a pod that the kubelet starts from a file on the node, so you can read its command line through the API. This command prints each flag on its own line and keeps the two that matter:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n kube-system get pod -l component=kube-apiserver -o jsonpath='{.items[0].spec.containers[0].command}' | tr ',' '\n' | grep -E 'authorization-mode|enable-admission-plugins'
 ```

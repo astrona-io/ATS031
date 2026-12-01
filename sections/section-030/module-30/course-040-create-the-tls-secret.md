@@ -27,8 +27,6 @@ Because the API server does not compare the certificate and the key, you do it y
 
 A certificate and a key belong together when they contain the same public key. For an RSA key pair, you can compare the modulus, which is one number from the public key. The commands print one hash for each file, and the two hashes must be identical.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 openssl x509 -in probe.crt -noout -modulus | openssl sha256
 openssl rsa -in probe.key -noout -modulus | openssl sha256

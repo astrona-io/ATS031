@@ -27,8 +27,6 @@ The option `sniStrict: true` works with Server Name Indication (SNI), the field 
 
 Start with the policy that runs now, so you have a result to compare with later.
 
-<!-- astrona:playground:renew -->
-
 Show the current option and the Traefik arguments that load the folder:
 
 ```sh

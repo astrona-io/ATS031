@@ -14,8 +14,6 @@ Time passes between the check and the use of a file. In a shared download direct
 
 Start with the first point. Copy the staged binary to a new place, compute the digest of the copy, look that digest up in the trusted manifest, and then remove the copy:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 NODE=astro-ats-031-playground-050-01-control-plane
 podman exec $NODE sh -c 'cp /var/lib/training-release/kubectl /tmp/kubectl-staged && sha256sum /tmp/kubectl-staged'

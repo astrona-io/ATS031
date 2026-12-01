@@ -42,8 +42,6 @@ Base64 is an encoding, not encryption. Anybody who can read the Secret can read 
 
 Read the type, decode the certificate to a file, and print its fields with `openssl`:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n starfleet get secret probe-tls -o jsonpath='{.type}{"\n"}'
 kubectl -n starfleet get secret probe-tls -o jsonpath='{.data.tls\.crt}' | base64 --decode > probe.crt

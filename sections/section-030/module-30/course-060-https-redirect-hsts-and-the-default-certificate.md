@@ -18,8 +18,6 @@ If you did not set your own default certificate, Traefik generates a self-signed
 
 The drawing shows the two cases: a known name gets the certificate from its Secret, and an unknown name gets the default certificate that no client trusts.
 
-<!-- astrona:playground:renew -->
-
 Start the port forward in a second terminal and leave it running:
 
 ```sh

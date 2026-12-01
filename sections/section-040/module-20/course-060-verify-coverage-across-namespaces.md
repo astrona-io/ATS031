@@ -10,8 +10,6 @@ Testing from the pods that already exist can miss a case, because those pods may
 
 The command `kubectl run` creates a pod. The options `--rm` and `-i` attach the output of the pod and delete the pod when it finishes, and `--restart=Never` makes it a plain pod. The loop sends the metadata request from every application namespace:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 for namespace in starfleet outpost dock; do
   kubectl -n "$namespace" run meta-check --rm -i --restart=Never --image=docker.io/curlimages/curl:8.11.1 --command -- curl -s -m 3 -o /dev/null -w "$namespace %{http_code}\n" http://169.254.169.254/latest/meta-data/

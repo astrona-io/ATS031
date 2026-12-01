@@ -8,8 +8,6 @@ Start with the path. `command -v kubelet` prints the file that the shell would r
 
 The kernel keeps a record for every running process in `/proc`. The entry `/proc/<pid>/exe` is a link to the file that the process was started from. The `<pid>` is the process identifier (PID), the number the kernel gives to each process. To find it, search the process names in `/proc`:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 NODE=astro-ats-031-playground-050-02-control-plane
 MIRROR=/var/lib/training-release/k8s

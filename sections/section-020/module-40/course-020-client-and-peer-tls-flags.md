@@ -23,8 +23,6 @@ The benchmark also asks that etcd uses its own CA and not the CA of the cluster.
 
 Now look at the real values. Open a shell on the node and print the lines of the manifest that hold the TLS settings. Only `root` can read the manifest, so the command uses `sudo`:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-031-playground-020-04
 sudo grep -e 'cert-file' -e 'key-file' -e 'client-cert-auth' -e 'trusted-ca-file' -e 'auto-tls' /etc/kubernetes/manifests/etcd.yaml

@@ -23,8 +23,6 @@ Some tools do need the socket, such as node agents that report container metrics
 
 You know what a socket mount gives a pod, so now find the pods that have one. You do not need `jq` for this. A JSONPath expression prints the namespace and name of each pod, together with the host paths of its volumes. Pods without a host path print an empty second column, so the command keeps only lines that contain a slash after the pod name:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get pods -A -o jsonpath='{range .items[*]}{.metadata.namespace}{"/"}{.metadata.name}{" "}{range .spec.volumes[*]}{.hostPath.path}{" "}{end}{"\n"}{end}' | grep -E ' /'
 ```

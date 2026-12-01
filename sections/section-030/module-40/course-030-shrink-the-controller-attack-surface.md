@@ -12,8 +12,6 @@ Traefik needs to read Secrets to load certificates. In the default installation,
 
 A tighter design runs one controller for each team in its own namespace. A Role, which gives permissions in one namespace only, and the namespaces option of the provider then limit the reading to that namespace. The command `kubectl auth can-i` tests a permission for any identity without changing anything.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl auth can-i list secrets --all-namespaces --as=system:serviceaccount:ingress-system:traefik
 kubectl auth can-i create pods --as=system:serviceaccount:ingress-system:traefik

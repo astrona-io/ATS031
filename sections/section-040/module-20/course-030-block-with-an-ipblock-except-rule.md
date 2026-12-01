@@ -28,8 +28,6 @@ There is one limit to know. The Kubernetes documentation describes `ipBlock` as 
 
 With the rule clear, you can apply it. First record the starting state. The two functions below send one request to the metadata address and one request to the `probe` Service in the same namespace:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 check_metadata() { kubectl -n "$1" exec "$2" -- curl -s -m 3 -o /dev/null -w '%{http_code}\n' http://169.254.169.254/latest/meta-data/; }
 check_service() { kubectl -n "$1" exec "$2" -- curl -s -m 3 -o /dev/null -w '%{http_code}\n' http://probe/; }

@@ -14,8 +14,6 @@ The drawing shows where the files are. Your shell on the host sends each command
 
 Start by listing the directory and reading the manifest:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 NODE=astro-ats-031-playground-050-01-control-plane
 podman exec $NODE ls -l /var/lib/training-release

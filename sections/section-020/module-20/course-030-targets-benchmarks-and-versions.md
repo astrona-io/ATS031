@@ -46,8 +46,6 @@ When the editions are close, the result is still useful. Most API server and kub
 
 The etcd data store holds the whole state of the cluster, and the benchmark checks it in its own section. Run the `etcd` target now, to see a target that a `master` run does not cover. The etcd manifest and the etcd data directory are on the control plane node, so you run it there.
 
-<!-- astrona:playground:renew -->
-
 Open a shell on the node and print the start and the end of the report:
 
 ```sh

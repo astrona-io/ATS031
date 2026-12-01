@@ -10,8 +10,6 @@ The `--check` option makes the tool do the comparison. It reads lines of the for
 
 The published `.sha256` file holds only the digest, so you add the two spaces and the name yourself. The downloads directory of the mirror holds a `kubectl` and its checksum file:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 NODE=astro-ats-031-playground-050-02-control-plane
 MIRROR=/var/lib/training-release/k8s

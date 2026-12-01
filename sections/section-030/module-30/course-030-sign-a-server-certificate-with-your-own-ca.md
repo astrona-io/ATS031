@@ -18,8 +18,6 @@ By default, the signing step does not copy extensions such as the Subject Altern
 
 The drawing shows which files each side holds: the CA keeps `ca.key`, the server keeps `probe.key`, and only the CSR travels to the CA.
 
-<!-- astrona:playground:renew -->
-
 Create the CA key and certificate in an empty working folder. The two `-addext` options mark the certificate as a CA and allow it to sign certificates.
 
 ```sh

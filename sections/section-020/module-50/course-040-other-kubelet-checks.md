@@ -37,8 +37,6 @@ The idle timeout has one unclear case. A kubeadm file may contain the value `0s`
 
 Before you change anything, see what the kubelet runs with now. Open a shell on the node and print these fields from `configz`. The `grep` keeps only the lines you need:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-031-playground-020-05
 NODE=astro-ats-031-playground-020-05

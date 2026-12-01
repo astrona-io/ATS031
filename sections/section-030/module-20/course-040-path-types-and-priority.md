@@ -24,8 +24,6 @@ The rules are easier to trust once you have seen them work. The Ingress below ha
 - the path `/api` goes to `scout`;
 - the exact path `/exact` goes to `scout`.
 
-<!-- astrona:playground:renew -->
-
 Save this as `ingress-paths.yaml`:
 
 ```yaml

@@ -8,8 +8,6 @@ On this page, you check four suspicious downloads. Then, for each one, you find 
 
 The downloads directory of the mirror holds a `kubectl`, a `kubeadm`, a `kubelet` and two more copies of `kubectl`. Each file has a checksum file with its name plus the suffix `.sha256`. List the directory, then check every file against its own checksum file:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 NODE=astro-ats-031-playground-050-02-control-plane
 MIRROR=/var/lib/training-release/k8s

@@ -20,8 +20,6 @@ You choose what to check with **targets**. Each target covers one section of the
 
 The playground node has the `kube-bench` binary in `/usr/local/bin/kube-bench` and the benchmark files in `/etc/kube-bench/cfg`. Open a shell with `astrona ssh astro-ats-031-playground-020-01` and run the control plane checks. kube-bench reads files that only `root` can read, so run it with `sudo`:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 sudo kube-bench run --targets master | tail -5
 ```

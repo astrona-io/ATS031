@@ -18,8 +18,6 @@ The drawing shows who does the work. The API server only stores the Ingress and 
 
 If `ingressClassName` names a class that no controller serves, nothing happens. The API server accepts the Ingress, but no request is routed. Each controller also reads its own annotations, so a task always names the class to use. Look at the class and the controller in the playground:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get ingressclass
 kubectl -n ingress-system get deployment,service

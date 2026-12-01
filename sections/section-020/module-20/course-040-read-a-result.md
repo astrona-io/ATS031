@@ -23,8 +23,6 @@ The drawing shows the three blocks in the order the tool prints them, and the nu
 
 The commands on this page read a report of the `master` target that you save in a file on the node. With a file, you can search the same report many times without running the audit again.
 
-<!-- astrona:playground:renew -->
-
 Open a shell on the node, save the report and read the summary at its end:
 
 ```sh

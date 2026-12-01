@@ -47,8 +47,6 @@ The drawing shows three different routes from a pod to authority outside the Kub
 
 Now that you know the three endpoints, check how the kubelet in your playground is set up. You can read the settings that the kubelet really uses through the API server proxy. The `configz` document on that proxy returns the live kubelet configuration.
 
-<!-- astrona:playground:renew -->
-
 Store the name of the control plane node and request the `configz` document:
 
 ```sh

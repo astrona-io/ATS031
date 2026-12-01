@@ -15,8 +15,6 @@ That `except` entry has side effects, so check two things before you use it:
 
 The node addresses must be exact, so list them first. This command prints one node name and its internal address per line:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get nodes -o jsonpath='{range .items[*]}{.metadata.name}{" "}{.status.addresses[?(@.type=="InternalIP")].address}{"\n"}{end}'
 ```

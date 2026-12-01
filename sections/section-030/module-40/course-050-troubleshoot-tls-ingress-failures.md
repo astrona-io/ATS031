@@ -16,8 +16,6 @@ The checks start at the objects nearest to the Kubernetes API and end with the c
 
 The SAN (Subject Alternative Name) is the list of host names a certificate is valid for. An IngressClass is the object that names the controller that serves an Ingress. Start with the first three checks, which only list objects:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get ingressclass
 kubectl -n starfleet get ingress

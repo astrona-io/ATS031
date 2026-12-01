@@ -25,8 +25,6 @@ kubeadm creates a separate certificate authority (CA) for etcd. A CA is the key 
 
 Open a shell on the node and list the etcd certificate files. Only `root` can read the directory, so the command uses `sudo`:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-031-playground-020-04
 sudo ls /etc/kubernetes/pki/etcd

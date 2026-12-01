@@ -24,8 +24,6 @@ From there, it can change the network rules of the node or read the kubelet cred
 
 The rule is easy to test in the playground. The pod `fake-imds` uses the host network. Try to isolate it with a policy that denies all ingress, then check whether a client can still reach it. Save this as `networkpolicy-deny-ingress.yaml`:
 
-<!-- astrona:playground:renew -->
-
 ```yaml
 apiVersion: networking.k8s.io/v1
 kind: NetworkPolicy

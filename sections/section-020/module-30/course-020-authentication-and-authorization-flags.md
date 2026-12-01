@@ -31,8 +31,6 @@ The value `AlwaysAllow` approves every request and fails the benchmark. The expe
 
 Now read the four flags in the manifest. The manifest belongs to `root`, so open a shell on the node with `astrona ssh astro-ats-031-playground-020-03` and use `sudo`. `grep` prints only lines that exist. A flag that is absent prints nothing, and the API server then uses its default.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 sudo grep -e '--anonymous-auth' -e '--authorization-mode' -e '--token-auth-file' -e '--kubelet-certificate-authority' /etc/kubernetes/manifests/kube-apiserver.yaml
 ```

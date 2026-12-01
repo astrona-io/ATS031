@@ -13,8 +13,6 @@ The `rules` section still decides where requests go. The `tls` section decides w
 
 Traefik also reads two annotations. `traefik.ingress.kubernetes.io/router.entrypoints: websecure` puts the route on the HTTPS entrypoint, which is the port where Traefik accepts HTTPS connections. `traefik.ingress.kubernetes.io/router.tls: 'true'` marks the router as a TLS router. Other controllers use other annotations, but `spec.tls` is the same for all of them.
 
-<!-- astrona:playground:renew -->
-
 Save this as `ingress-probe.yaml`:
 
 ```yaml

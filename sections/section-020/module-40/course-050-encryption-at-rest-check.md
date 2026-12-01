@@ -27,8 +27,6 @@ The key is the weak point of every local provider. It sits in a file on the cont
 
 Open a shell on the node. Generate a random 32 byte key and print it as base64 text. The value goes into the file in the next step:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-031-playground-020-04
 head -c 32 /dev/urandom | base64

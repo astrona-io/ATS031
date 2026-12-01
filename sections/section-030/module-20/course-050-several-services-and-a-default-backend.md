@@ -15,8 +15,6 @@ A rule without a `host` matches every host. It is the usual way to catch request
 
 The field `spec.defaultBackend` names a Service that receives every request that no rule matches. Traefik supports it as a catch-all router with the lowest priority. Only one Ingress of a class should define a default backend. Two definitions compete, and you cannot predict which one wins.
 
-<!-- astrona:playground:renew -->
-
 Save this as `ingress-bridge.yaml`. It publishes `probe` under `/probe` and `scout` under `/scout` on the host `bridge.local`, and it sends everything else to `scout`.
 
 ```yaml

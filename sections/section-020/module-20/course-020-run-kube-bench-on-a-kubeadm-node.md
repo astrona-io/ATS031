@@ -10,8 +10,6 @@ The playground node has the binary in `/usr/local/bin/kube-bench`. The program r
 
 A static pod is a pod that the kubelet starts from a manifest file on the node, without the API server. kubeadm runs the API server, the controller manager, the scheduler and etcd as static pods.
 
-<!-- astrona:playground:renew -->
-
 Open a shell on the node and run the `master` target, which checks the control plane components. Save the report in a file, because the next steps read it more than once:
 
 ```sh
