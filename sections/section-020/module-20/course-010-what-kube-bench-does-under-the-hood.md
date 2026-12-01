@@ -64,8 +64,6 @@ The drawing compares the three places where `kube-bench` can run and what it can
 
 The definition files are plain text, so you can read them without running an audit. On the playground node they are in `/etc/kube-bench/cfg`. The `kube-bench` container image keeps the same files in `/opt/kube-bench/cfg`.
 
-<!-- astrona:playground:renew -->
-
 Open a shell on the node and list the directories of the CIS editions:
 
 ```sh

@@ -11,8 +11,6 @@ Start with the logs, because they need nothing more than `kubectl`. Traefik writ
 - The **normal log** has the level `INFO` in this playground. It reports the start of the providers and errors, for example a Service that Traefik cannot find.
 - The **access log** has one line per request. The argument `--accesslog=true` switches it on.
 
-<!-- astrona:playground:renew -->
-
 Save this as `ingress-inspect.yaml`. It routes the host `inspect.local` to the `probe` Service:
 
 ```yaml

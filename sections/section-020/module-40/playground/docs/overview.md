@@ -7,8 +7,6 @@ exam_objectives:
 
 This ungraded playground is one virtual machine (VM) that runs a single-node Kubernetes v1.35 cluster built with kubeadm, the standard tool that installs a cluster on a Linux machine. The node `astro-ats-031-playground-020-04` is the control plane and also runs your pods. etcd, the key-value database of the cluster, runs on it as a static pod, a pod that the kubelet starts from a file in `/etc/kubernetes/manifests`. The Secret `launch-code` in the `starfleet` namespace exists and no encryption configuration is set. The permissions of the etcd data directory are wider than the benchmark allows.
 
-<!-- astrona:playground:renew -->
-
 Open a shell on the node. You log in as the `student` user, which has `sudo` and a kubeconfig file for the cluster. A kubeconfig file tells kubectl, the Kubernetes command-line tool, which cluster to use and which credentials to send.
 
 ```sh

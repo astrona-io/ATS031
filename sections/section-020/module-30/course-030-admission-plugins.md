@@ -38,8 +38,6 @@ This plugin has a cost. Each container start pulls image metadata from the regis
 
 With the rule in mind, you can now find out which plugins run on the playground. First, read the flags in the manifest. Open a shell on the node with `astrona ssh astro-ats-031-playground-020-03`. The manifest belongs to `root`, so read it with `sudo`:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 sudo grep -e 'admission-plugins' /etc/kubernetes/manifests/kube-apiserver.yaml
 ```

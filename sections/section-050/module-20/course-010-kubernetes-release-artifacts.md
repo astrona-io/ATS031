@@ -24,8 +24,6 @@ The project also publishes full release tarballs, for example the server tarball
 
 The playground mirror copies this layout, without the host name. Set two variables, then list the staged release directories. The node name follows the name of the playground.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 NODE=astro-ats-031-playground-050-02-control-plane
 MIRROR=/var/lib/training-release/k8s

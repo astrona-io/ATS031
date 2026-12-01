@@ -20,8 +20,6 @@ A key-based exercise without network access cannot reach Rekor, so the commands 
 
 Now you can check a real signature. The fixture directory holds `cosign.pub`, `build-record.txt` and its signature. If the listing there contains `NO-COSIGN`, the node has no `cosign`, and this page is reading only.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 NODE=astro-ats-031-playground-050-03-control-plane
 SIGNED=/var/lib/training-release/signed

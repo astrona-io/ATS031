@@ -9,8 +9,6 @@ This ungraded playground is one virtual machine (VM) that runs a single-node Kub
 
 kube-bench, the tool that checks a node against the Center for Internet Security (CIS) Kubernetes Benchmark, is installed in `/usr/local/bin/kube-bench`, with its benchmark files in `/etc/kube-bench/cfg`.
 
-<!-- astrona:playground:renew -->
-
 Open a shell on the node. You log in as the `student` user, which has `sudo` and a kubeconfig file for the cluster. A kubeconfig file tells kubectl, the Kubernetes command-line tool, which cluster to use and which credentials to send.
 
 ```sh

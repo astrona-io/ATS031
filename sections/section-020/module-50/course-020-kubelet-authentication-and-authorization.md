@@ -30,8 +30,6 @@ Now see the weak case for yourself. The playground has one node, so the request 
 
 The request uses the node network address, not the loopback address, so it takes the same path as a request from another host. The option `-o /dev/null -w` prints only the HTTP status code:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-031-playground-020-05
 NODE=astro-ats-031-playground-020-05

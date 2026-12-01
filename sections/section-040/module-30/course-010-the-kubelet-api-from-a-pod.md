@@ -25,8 +25,6 @@ The kubelet can also serve a read-only HTTP port. The setting `readOnlyPort` con
 
 A pod reaches the kubelet on the address of the node. So first store the address of the worker node. The command selects the node that does not carry the control plane label, and prints its internal address:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 WORKER_IP=$(kubectl get nodes -l '!node-role.kubernetes.io/control-plane' -o jsonpath='{.items[0].status.addresses[?(@.type=="InternalIP")].address}')
 echo "$WORKER_IP"

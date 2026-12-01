@@ -10,8 +10,6 @@ Two options limit a run. The `--check` option takes a comma-separated list of ch
 
 Check numbers differ between editions. So first find the numbers in a full report, and then use them with the same edition.
 
-<!-- astrona:playground:renew -->
-
 Open a shell on the node and run two API server checks:
 
 ```sh

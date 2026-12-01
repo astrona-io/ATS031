@@ -32,8 +32,6 @@ The benchmark asks for these permissions:
 
 In the playground, the three control plane manifests were widened on purpose. Show their current state. Open a shell on the node with `astrona ssh astro-ats-031-playground-020-03` and read the mode, the owner and the group of each file:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 sudo stat -c '%a %U:%G %n' /etc/kubernetes/manifests/etcd.yaml /etc/kubernetes/manifests/kube-apiserver.yaml /etc/kubernetes/manifests/kube-controller-manager.yaml /etc/kubernetes/manifests/kube-scheduler.yaml
 sudo stat -c '%a %U:%G %n' /etc/kubernetes/admin.conf /etc/kubernetes/controller-manager.conf /etc/kubernetes/scheduler.conf

@@ -19,8 +19,6 @@ In the playground, a single manifest created all of them when the cluster starte
 
 A `kind` node is a container, so your machine cannot reach the node addresses by default. A `kind` cluster configuration can map node ports to ports on your machine with `extraPortMappings`. This playground uses `kubectl port-forward` instead, so it needs no mapping.
 
-<!-- astrona:playground:renew -->
-
 Start with the IngressClass, then list the controller objects:
 
 ```sh

@@ -26,8 +26,6 @@ The check numbers differ between editions of the benchmark. Find the checks by t
 
 The playground widened the directory on purpose. Open a shell on the node. The `stat` command prints the mode as a number, then the owner and group, then the name:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-031-playground-020-04
 sudo stat -c '%a %U:%G %n' /var/lib/etcd

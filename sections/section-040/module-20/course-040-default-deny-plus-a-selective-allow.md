@@ -20,8 +20,6 @@ The drawing shows the two cases. A labelled pod matches both policies and gets t
 
 Now build the two policies in `dock`. The commands below need the `block-metadata` policy in `dock`, so you apply it again here. Applying an object that already exists with the same content changes nothing.
 
-<!-- astrona:playground:renew -->
-
 Save this as `networkpolicy-block-metadata.yaml`:
 
 ```yaml

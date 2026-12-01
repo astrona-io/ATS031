@@ -19,8 +19,6 @@ The command `openssl req` creates certificate requests. With the option `-x509`,
 
 The drawing shows the two files that the command writes, and that the certificate names itself as its own issuer.
 
-<!-- astrona:playground:renew -->
-
 Run the command in an empty working folder on your own machine:
 
 ```sh

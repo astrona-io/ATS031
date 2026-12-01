@@ -26,8 +26,6 @@ The drawing shows the four sources, the two that override the file, and the `con
 
 The order is clear on paper, so now find the real sources on your node. The playground has one node, `astro-ats-031-playground-020-05`. It is the control plane and also runs pods, so its kubelet is the one the playground weakened. Open a shell on the node, set the node name and print the kubelet unit file together with its drop-ins:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-031-playground-020-05
 NODE=astro-ats-031-playground-020-05

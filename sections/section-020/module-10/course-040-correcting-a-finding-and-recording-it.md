@@ -22,8 +22,6 @@ The `--profiling` flag of the API server turns on the `/debug/pprof` endpoints. 
 
 Before you change anything, look at what is exposed. A cluster administrator can read this endpoint through `kubectl`. Open a shell with `astrona ssh astro-ats-031-playground-020-01` and run:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get --raw /debug/pprof/
 ```

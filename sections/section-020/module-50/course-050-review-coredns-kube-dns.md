@@ -24,8 +24,6 @@ Start with the pods themselves. CoreDNS runs as the Deployment `coredns` in the 
 
 The kubeadm manifest drops all other capabilities, forbids privilege escalation and mounts the root filesystem read-only. Print the security context of the container and the service account:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n kube-system get deployment coredns -o jsonpath='{.spec.template.spec.containers[0].securityContext}{"\n"}{.spec.template.spec.serviceAccountName}{"\n"}'
 ```

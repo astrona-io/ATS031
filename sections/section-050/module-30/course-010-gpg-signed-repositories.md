@@ -32,8 +32,6 @@ There is one more catch. A key that you fetch from the same site as the packages
 
 With the theory in place, you can check real signatures. The fixture directory on the control plane node holds a public key and signed files. List it, and print the key details with `gpg --show-keys`, which reads a key file without importing it:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 NODE=astro-ats-031-playground-050-03-control-plane
 SIGNED=/var/lib/training-release/signed

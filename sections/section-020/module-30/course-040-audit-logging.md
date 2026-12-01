@@ -48,8 +48,6 @@ The drawing shows that the policy goes into the container through one mount, and
 
 With the flags and the mounts clear, you can turn audit logging on. Look at the staged policy first. It is on the node, and nothing uses it yet. Open a shell on the node with `astrona ssh astro-ats-031-playground-020-03` and print the file:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 cat /opt/training/audit-policy.yaml
 ```

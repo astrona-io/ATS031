@@ -14,8 +14,6 @@ The drawing shows the test you run on this page: the same request before and aft
 
 Test the endpoint before you change anything. Open a shell on the node with `astrona ssh astro-ats-031-playground-020-03`. The request goes through the API server as your administrator user:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get --raw /debug/pprof/ | head -n 5
 ```

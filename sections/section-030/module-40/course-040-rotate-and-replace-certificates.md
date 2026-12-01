@@ -10,8 +10,6 @@ Before you replace a certificate, you need to know which one is served now and w
 
 The command `openssl x509 -checkend` takes a number of seconds. It exits with 0 when the certificate is still valid after that time, and with 1 when it will have expired by then. Because the answer is an exit status, a script or a monitor can use it.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n starfleet get secret probe-tls -o jsonpath='{.data.tls\.crt}' | base64 --decode > old.crt
 openssl x509 -in old.crt -noout -serial -enddate

@@ -32,8 +32,6 @@ The drawing shows that you never edit the original in place: you edit the copy o
 
 When the playground started, it saved a copy of every original manifest in `/opt/training/backup`. The files belong to `root`, so you work in a shell on the node and use `sudo`. Open the shell. You log in as the `student` user, and the second command shows that `kubectl` points at this cluster:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-031-playground-020-03
 kubectl config current-context

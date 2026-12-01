@@ -24,8 +24,6 @@ The API server can proxy a request to the kubelet of a node: it passes the reque
 
 Open a shell with `astrona ssh astro-ats-031-playground-020-01`. Then request the configuration of the node `astro-ats-031-playground-020-01`, and format the JSON with `python3 -m json.tool`:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get --raw "/api/v1/nodes/astro-ats-031-playground-020-01/proxy/configz" | python3 -m json.tool | grep -A2 -e '"anonymous"' -e '"authorization"'
 ```

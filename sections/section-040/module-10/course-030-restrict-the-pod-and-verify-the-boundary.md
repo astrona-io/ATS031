@@ -13,8 +13,6 @@ The policy selects `shuttle` for egress only. It allows two destinations:
 
 Nothing else is listed, so Calico drops everything else. That includes `metadata-simulator`, which is a pod with the label `app: metadata-simulator`.
 
-<!-- astrona:playground:renew -->
-
 Save this as `networkpolicy-shuttle-isolation.yaml`:
 
 ```yaml

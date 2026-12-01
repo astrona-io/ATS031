@@ -23,8 +23,6 @@ The destination matters as well. The real metadata service lives on a link-local
 
 The playground has no cloud, so you model the metadata service with a web server pod. The pod listens on port 8080, and you reach it by its pod IP address. The network question is the same for a cloud endpoint and for a pod: which sources may open a connection to this address and port.
 
-<!-- astrona:playground:renew -->
-
 Save this as `pod-metadata-simulator.yaml`:
 
 ```yaml

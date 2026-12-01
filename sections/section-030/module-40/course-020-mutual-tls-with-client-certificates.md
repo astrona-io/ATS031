@@ -23,8 +23,6 @@ The drawing shows the three pieces you create on this page. The CA file comes fr
 
 The first piece is the CA and one client certificate that it signs. The commands create a CA key and certificate, then a key and a certificate signing request (CSR) for the client, and then sign the request with the CA.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 openssl req -x509 -nodes -newkey rsa:2048 -days 30 -keyout client-ca.key -out client-ca.crt -subj "/CN=starfleet-client-ca"
 openssl req -nodes -newkey rsa:2048 -keyout client.key -out client.csr -subj "/CN=ensign-one"

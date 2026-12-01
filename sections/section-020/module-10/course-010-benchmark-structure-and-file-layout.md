@@ -34,8 +34,6 @@ On a managed service, the cloud provider runs the control plane. You then have n
 
 The files of a kubeadm node belong to `root`, so you read them from a shell on the node with `sudo`. Open a shell on the playground node. You log in as the `student` user, and the second command shows that `kubectl` points at this cluster:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-031-playground-020-01
 kubectl config current-context

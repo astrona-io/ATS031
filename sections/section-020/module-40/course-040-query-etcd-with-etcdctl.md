@@ -23,8 +23,6 @@ kubeadm, the tool that installed the cluster, creates a health-check client cert
 
 Start with two harmless questions: is etcd healthy, and which members does it have? Open a shell on the node, set the node name and the pod name, then run both queries:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-031-playground-020-04
 NODE=astro-ats-031-playground-020-04

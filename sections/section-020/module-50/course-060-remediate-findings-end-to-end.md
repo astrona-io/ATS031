@@ -29,8 +29,6 @@ On the playground node, the binary is `/usr/local/bin/kube-bench`, and its bench
 
 The commands on this page expect the starting state of the playground, with the kubelet still weak. If you changed the kubelet before, your lists are shorter than the ones shown here. Open a shell on the node, save the report to a file and list the failing checks:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-031-playground-020-05
 NODE=astro-ats-031-playground-020-05

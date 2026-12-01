@@ -42,8 +42,6 @@ The drawing shows why the fifth pattern is different. The `drifter` pod passes t
 
 Two of these patterns are safe to run in the playground. You use the `outpost` namespace. First, apply a correct blocking policy, so you start from a protected state.
 
-<!-- astrona:playground:renew -->
-
 Save this as `networkpolicy-block-metadata.yaml`:
 
 ```yaml

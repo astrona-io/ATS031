@@ -14,8 +14,6 @@ This means two failures look alike from the client side. A wrong host name and a
 
 To see SNI at work, the controller needs a second host with its own certificate. The `scout-tls` Secret in `starfleet` holds a self-signed certificate for `scout.local`. Route that host to the `probe` Service as well.
 
-<!-- astrona:playground:renew -->
-
 Save this as `ingress-scout.yaml`:
 
 ```yaml

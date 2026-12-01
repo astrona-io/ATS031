@@ -16,8 +16,6 @@ The port is the Service port (80 here), not the container port (8080). The Servi
 
 Traefik also reads one annotation for the plain HTTP route. An annotation is a key and value in the object's metadata that a program can read. `traefik.ingress.kubernetes.io/router.entrypoints: web` puts the router on the HTTP entrypoint only. Without that annotation, Traefik adds the router to all entrypoints.
 
-<!-- astrona:playground:renew -->
-
 Save this as `ingress-probe.yaml`:
 
 ```yaml

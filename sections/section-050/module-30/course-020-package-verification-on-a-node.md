@@ -29,8 +29,6 @@ Packages also carry a signature. `rpm -K` can check it against an imported key, 
 
 Now you can see the check work. The playground node is a Debian-based container with `dpkg`, so the check runs there. Start with the file that matters most on a Kubernetes node: the `kubelet`, the agent that starts the containers on each node. `dpkg -S` names the package that installed a path:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 NODE=astro-ats-031-playground-050-03-control-plane
 podman exec $NODE dpkg -S /usr/bin/kubelet

@@ -42,8 +42,6 @@ A ValidatingAdmissionPolicyBinding is a second object. It says which requests th
 
 The example policy below allows only images from `docker.io/library/`. Its `matchConstraints` select Pod requests, and the expression must be true for every container. `failurePolicy: Fail` makes the API server refuse the request if the expression cannot be evaluated. Save this as `validatingadmissionpolicy-allowed-registry.yaml`:
 
-<!-- astrona:playground:renew -->
-
 ```yaml
 apiVersion: admissionregistration.k8s.io/v1
 kind: ValidatingAdmissionPolicy

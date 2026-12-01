@@ -9,8 +9,6 @@ This ungraded playground is one virtual machine (VM) that runs a single-node Kub
 
 Because the node is a real machine, kube-bench reads the real files and processes of the API server, etcd and the kubelet. That is the same work you do on a node in the exam.
 
-<!-- astrona:playground:renew -->
-
 Open a shell on the node. You log in as the `student` user, which has `sudo` and a kubeconfig file for the cluster. A kubeconfig file tells kubectl, the Kubernetes command-line tool, which cluster to use and which credentials to send.
 
 ```sh

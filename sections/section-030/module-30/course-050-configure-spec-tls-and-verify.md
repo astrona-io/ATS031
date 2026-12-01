@@ -22,8 +22,6 @@ Traefik also needs two annotations for an HTTPS route. An annotation is a key an
 
 Other controllers use other annotations, but `spec.tls` is the same everywhere.
 
-<!-- astrona:playground:renew -->
-
 Save this as `ingress-probe-tls.yaml`:
 
 ```yaml

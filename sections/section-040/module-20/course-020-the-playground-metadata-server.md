@@ -22,8 +22,6 @@ The drawing shows that the client pod is the one the policy applies to, at its o
 
 You start by confirming where the server runs and which network it uses. The first command lists the pod with its node. The second command prints the host network setting:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n metadata-stub get pod fake-imds -o wide
 kubectl -n metadata-stub get pod fake-imds -o jsonpath='{.spec.hostNetwork}{"\n"}'
